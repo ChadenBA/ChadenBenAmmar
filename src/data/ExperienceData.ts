@@ -1,4 +1,42 @@
 export const experiences = [
+     {
+  role: "DevSecOps & Cloud Engineering Intern",
+  company: "OliveSoft",
+  type: "Internship",
+  duration: "Feb 2026 - Jun 2026 · 4 mos",
+  location: "Sfax, Tunisia",
+  description: [
+    "Designed and automated cloud-native infrastructure for OLIA, a Generative AI platform, with a focus on portability, security, and reproducible deployments.",
+    "Automated the deployment of the OLIA platform on a virtual machine using Ansible and Docker Swarm, establishing a reproducible containerized infrastructure.",
+    "Provisioned infrastructure using Terraform and deployed containerized workloads on Microsoft Azure and Azure Kubernetes Service (AKS).",
+    "Contributed to the evolution of the platform from a Docker Swarm-based deployment toward a Kubernetes architecture on Azure AKS.",
+    "Implemented GitOps-based application delivery using Argo CD and Helm with declarative Kubernetes deployments.",
+    "Built and enhanced CI/CD workflows using Docker and GitHub Actions, integrating automation and security practices into the delivery lifecycle.",
+    "Integrated HashiCorp Vault for centralized secrets management and secure secret injection into Kubernetes workloads.",
+    "Implemented observability using Prometheus, Grafana, Loki, and alerting to improve platform visibility and troubleshooting.",
+    "Developed automated backup and recovery solutions for critical platform components and persistent data to strengthen resilience and disaster recovery."
+  ],
+  technologies: [
+    "Azure",
+    "AKS",
+    "Kubernetes",
+    "Docker",
+    "Docker Swarm",
+    "Ansible",
+    "Terraform",
+    "Helm",
+    "Argo CD",
+    "GitOps",
+    "GitHub Actions",
+    "HashiCorp Vault",
+    "Istio",
+    "Prometheus",
+    "Grafana",
+    "Loki",
+    "DevSecOps"
+  ]
+},
+
     {
       role: "Cybersecurity & DevOps Intern",
       company: "EventokenX",
