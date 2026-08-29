@@ -5,7 +5,9 @@ import { motion } from "framer-motion";
 const AboutMe: React.FC = () => {
   const theme = useTheme();
   const isDark = theme.palette.mode === "dark";
-  const accentGradient = "bg-gradient-to-r from-blue-500 to-purple-500";
+
+  const accentGradient =
+    "bg-gradient-to-r from-blue-500 to-purple-500";
 
   const highlightClass = `font-bold ${accentGradient} text-transparent bg-clip-text`;
 
@@ -32,9 +34,13 @@ const AboutMe: React.FC = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
+          {/* Introduction */}
           <p>
-            👋 Hi, I’m{" "}
-            <span className={highlightClass}>Chaden Ben Ammar</span>, a{" "}
+            👋 Hi, I am{" "}
+            <span className={highlightClass}>
+              Chaden Ben Ammar
+            </span>
+            , a{" "}
             <span className="font-semibold">
               Teleinformatics Engineer
             </span>{" "}
@@ -47,6 +53,7 @@ const AboutMe: React.FC = () => {
 
           <br />
 
+          {/* Cloud & Infrastructure */}
           <p>
             I build and automate{" "}
             <span className={highlightClass}>
@@ -62,6 +69,7 @@ const AboutMe: React.FC = () => {
 
           <br />
 
+          {/* DevOps & DevSecOps */}
           <p>
             My DevOps and DevSecOps experience includes{" "}
             <span className="font-semibold">
@@ -74,6 +82,7 @@ const AboutMe: React.FC = () => {
 
           <br />
 
+          {/* Cybersecurity */}
           <p>
             I also focus on{" "}
             <span className={highlightClass}>
@@ -90,6 +99,7 @@ const AboutMe: React.FC = () => {
 
           <br />
 
+          {/* OLIA Experience */}
           <p>
             One of my key engineering projects was{" "}
             <span className={highlightClass}>OLIA</span>, a Generative AI
@@ -101,14 +111,19 @@ const AboutMe: React.FC = () => {
             <span className="font-semibold">
               Kubernetes architecture on Azure AKS
             </span>
-            , using Terraform, Ansible, Helm, Argo CD, Vault, Istio, and
-            observability tools such as Prometheus, Grafana, and Loki.
+            , using{" "}
+            <span className="font-semibold">
+              Terraform, Ansible, Helm, Argo CD, HashiCorp Vault, Istio,
+              Prometheus, Grafana, and Loki
+            </span>
+            .
           </p>
 
           <br />
 
+          {/* Engineering Approach */}
           <p>
-            I’m driven by{" "}
+            I am driven by{" "}
             <span className={highlightClass}>
               automation, security by design, infrastructure portability,
               observability, and continuous learning
@@ -119,8 +134,9 @@ const AboutMe: React.FC = () => {
 
           <br />
 
+          {/* Career Goals */}
           <p>
-            🎯 I’m open to opportunities in{" "}
+            🎯 I am open to opportunities in{" "}
             <span className={highlightClass}>
               DevOps, DevSecOps, Cloud Engineering, Platform Engineering,
               and Cloud Security
