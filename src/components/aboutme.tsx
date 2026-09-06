@@ -46,7 +46,7 @@ const AboutMe: React.FC = () => {
             </span>{" "}
             specializing in{" "}
             <span className={highlightClass}>
-              DevOps, DevSecOps, Cloud Engineering, and Cybersecurity
+              DevOps, DevSecOps, Cloud Engineering 
             </span>
             .
           </p>
