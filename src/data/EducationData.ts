@@ -3,7 +3,7 @@ export const education = [
       institution:
         "Higher Institute of Computer Science and Communication Technologies of Sousse",
       degree: "National Engineering Degree in Telecommunications and Computer Science",
-      period: "2024 – Present",
+      period: "2024 – 2026",
       location: "Sousse",
       skills: ["Telecommunications", "Team Projects", "Networking", "Cloud Computing", "Security"],
       description:
