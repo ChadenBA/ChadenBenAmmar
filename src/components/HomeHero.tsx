@@ -49,17 +49,14 @@ const HomeHero = () => {
          
 
           <motion.p custom={2} variants={textVariants}>
-            Passionate about{" "}
-            <span className="font-medium">Software Engineering</span>,{" "}
-            <span className="font-medium">DevOps</span>,{" "}
-            <span className="font-medium">DevSecOps</span>, and{" "}
-            <span className="font-medium">Cybersecurity</span>.
+            DevSecOps & Cloud Engineer{" "}
+            <span className="font-medium">Building secure-by-design infrastructure with Terraform, Kubernetes, and CI/CD 
+</span>,{" "}
+            <span className="font-medium">Bridging the gap between fast software delivery and real security</span>,{" "}
+          
           </motion.p>
 
-          <motion.p custom={3} variants={textVariants}>
-             Always exploring and learning in the world of{" "}
-            <span className="font-semibold">secure software development</span>.
-          </motion.p>
+
         </motion.div>
 
         <div className="flex justify-center lg:justify-start space-x-4 mt-4">
