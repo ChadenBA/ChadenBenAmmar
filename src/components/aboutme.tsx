@@ -6,9 +6,7 @@ const AboutMe: React.FC = () => {
   const theme = useTheme();
   const isDark = theme.palette.mode === "dark";
 
-  const accentGradient =
-    "bg-gradient-to-r from-blue-500 to-purple-500";
-
+  const accentGradient = "bg-gradient-to-r from-blue-500 to-purple-500";
   const highlightClass = `font-bold ${accentGradient} text-transparent bg-clip-text`;
 
   return (
@@ -27,121 +25,70 @@ const AboutMe: React.FC = () => {
         </h2>
 
         <motion.div
-          className={`text-lg leading-relaxed max-w-3xl mx-auto ${
+          className={`text-lg leading-relaxed max-w-3xl mx-auto space-y-6 text-left ${
             isDark ? "text-gray-300" : "text-gray-600"
           }`}
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
-          {/* Introduction */}
           <p>
-            👋 Hi, I am{" "}
+            👋 Hi, I am <span className={highlightClass}>Chaden Ben Ammar</span>, a
+            Teleinformatics Engineer working across DevOps, DevSecOps, and
+            Cloud Engineering. I like building infrastructure that's secure
+            by default rather than secured as an afterthought and I am
+            currently ranked in the{" "}
+            <span className={highlightClass}>top 1% on TryHackMe</span>.
+          </p>
+
+          <p>
+            Most of my hands-on work sits at the intersection of cloud and
+            platform engineering: Kubernetes, Microsoft Azure and AKS,
+            Docker, Terraform, Helm, Ansible, and GitOps. I care about
+            infrastructure that's reproducible and portable, not
+            click-ops that only lives in one engineer's head.
+          </p>
+
+          <p>
+            On the DevSecOps side, that means CI/CD pipelines with security
+            built into the pipeline itself infrastructure as code, container
+            hardening, GitOps delivery with Argo CD, and secrets management
+            with HashiCorp Vault, so credentials never end up hardcoded
+            or floating around in plaintext configs.
+          </p>
+
+          <p>
+            I also spend time on the{" "}
             <span className={highlightClass}>
-              Chaden Ben Ammar
-            </span>
-            , a{" "}
-            <span className="font-semibold">
-              Teleinformatics Engineer
+              application and cloud security
             </span>{" "}
-            specializing in{" "}
+            side — vulnerability scanning, security testing, container
+            security, and access control using tools like Trivy,
+            SonarQube, Snyk, Burp Suite, Nmap, and Wireshark to catch
+            issues before they ship rather than after.
+          </p>
+
+          <p>
+            One of the more substantial projects I've worked on was a
+            generative AI platform, where I helped lead its migration
+            from a Docker Swarm deployment on a single VM to a proper{" "}
             <span className={highlightClass}>
-              DevOps, DevSecOps, Cloud Engineering 
-            </span>
-            .
-          </p>
-
-          <br />
-
-          {/* Cloud & Infrastructure */}
-          <p>
-            I build and automate{" "}
-            <span className={highlightClass}>
-              secure, scalable, and reliable cloud-native infrastructure
-            </span>
-            , with hands-on experience across{" "}
-            <span className="font-semibold">
-              Kubernetes, Microsoft Azure, AKS, Docker, Terraform, Helm,
-              Ansible, and GitOps
-            </span>
-            .
-          </p>
-
-          <br />
-
-          {/* DevOps & DevSecOps */}
-          <p>
-            My DevOps and DevSecOps experience includes{" "}
-            <span className="font-semibold">
-              CI/CD automation, Infrastructure as Code, containerization,
-              Kubernetes orchestration, GitOps with Argo CD, and secure
-              secrets management with HashiCorp Vault
-            </span>
-            .
-          </p>
-
-          <br />
-
-          {/* Cybersecurity */}
-          <p>
-            I also focus on{" "}
-            <span className={highlightClass}>
-              cloud and application security
-            </span>
-            , with experience in vulnerability scanning, security testing,
-            container security, access control, and integrating security
-            practices into CI/CD workflows using tools such as{" "}
-            <span className="font-semibold">
-              Trivy, SonarQube, Snyk, Burp Suite, Nmap, and Wireshark
-            </span>
-            .
-          </p>
-
-          <br />
-
-          {/* OLIA Experience */}
-          <p>
-            One of my key engineering projects was{" "}
-            <span className={highlightClass}>OLIA</span>, a Generative AI
-            platform where I contributed to the evolution from a{" "}
-            <span className="font-semibold">
-              Docker Swarm-based deployment on a virtual machine
-            </span>{" "}
-            toward a{" "}
-            <span className="font-semibold">
               Kubernetes architecture on Azure AKS
             </span>
-            , using{" "}
-            <span className="font-semibold">
-              Terraform, Ansible, Helm, Argo CD, HashiCorp Vault, Istio,
-              Prometheus, Grafana, and Loki
-            </span>
-            .
+            , standing up the surrounding platform with Terraform,
+            Ansible, Helm, Argo CD, Vault, Istio, and a Prometheus/Grafana/Loki
+            observability stack along the way.
           </p>
 
-          <br />
-
-          {/* Engineering Approach */}
           <p>
-            I am driven by{" "}
+            What ties all of this together for me is automation, security
+            by design, and observability taking infrastructure and
+            security problems that are genuinely messy and turning them
+            into something maintainable. I'm currently open to roles in{" "}
             <span className={highlightClass}>
-              automation, security by design, infrastructure portability,
-              observability, and continuous learning
+              DevSecOps and Cloud Engineering
             </span>
-            . I enjoy turning complex infrastructure and security challenges
-            into practical, maintainable solutions.
-          </p>
-
-          <br />
-
-          {/* Career Goals */}
-          <p>
-            🎯 I am open to opportunities in{" "}
-            <span className={highlightClass}>
-              DevOps, DevSecOps, Cloud Engineering, Platform Engineering,
-              and Cloud Security
-            </span>
-            .
+            , including platform engineering and cloud security.
           </p>
         </motion.div>
       </div>

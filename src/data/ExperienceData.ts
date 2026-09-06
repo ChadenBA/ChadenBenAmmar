@@ -33,7 +33,9 @@ export const experiences = [
     "Prometheus",
     "Grafana",
     "Loki",
-    "DevSecOps"
+    "DevSecOps",
+    "Litellm",
+    "keycloak"
   ]
 },
 
