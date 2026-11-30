@@ -3,7 +3,7 @@ import { Project } from '@/types/project';
 export const projects: Project[] = [
   {
   title: 'Secure File Transfer System with Threat Detection',
-  date: 'Personal Project: 2025',
+  date: 'Personal Project: 2026',
   tags: [
     'Cybersecurity',
     'DevOps',
