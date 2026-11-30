@@ -15,7 +15,7 @@ const DownloadCVButton: React.FC = () => {
       {open && (
         <div className="absolute mt-2 w-44 bg-gray-800 border border-gray-700 rounded-lg shadow-lg z-10">
           <a
-            href="/cv/Chaden_Ben_Ammar_CV_DevOps.pdf"
+            href="/cv/CV_Chaden_Ben_Ammar_ENG_DEVOPS.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="block px-4 py-2 text-white hover:bg-blue-600 transition"
@@ -24,7 +24,7 @@ const DownloadCVButton: React.FC = () => {
             English
           </a>
           <a
-            href="/cv/CV_Chaden_ben_ammar_fr_devops.pdf"
+            href="/cv/CV_Chaden_Ben_Ammar_fr_DEVOPS.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="block px-4 py-2 text-white hover:bg-blue-600 transition"
