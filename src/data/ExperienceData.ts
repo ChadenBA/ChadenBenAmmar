@@ -56,7 +56,7 @@ export const experiences = [
     },
     {
       role: "Full-Stack Web Developer / DevOps Intern",
-      company: "Mindlinks (Capacity Building Center)",
+      company: "Medzone",
       type: "Internship",
       duration: "Jun 2024 - Aug 2024 · 3 mos",
       location: "Sousse, Sahloul · Remote",
